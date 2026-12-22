@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Countersign.Api/Countersign.Api.csproj" />
+    <Project Path="src/Countersign.Core/Countersign.Core.csproj" />
+    <Project Path="src/Countersign.Infrastructure/Countersign.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Countersign.Tests/Countersign.Tests.csproj" />
+  </Folder>
+</Solution>
