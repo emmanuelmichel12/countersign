@@ -20,9 +20,9 @@ namespace Countersign.Core.Entities
     public class Incident
     {
         public Guid Id { get; set; }
-        public required Guid? AssetId { get; set; }
+        public required Guid AssetId { get; set; }
         public required Guid ReportedBy { get; set; }
-        public Guid AssignedTo { get; set; }
+        public Guid? AssignedTo { get; set; }
         public required SeverityStatus Severity { get; set; }
         public IncidentStatus Status { get; set; } = IncidentStatus.Open;
         public required string Description { get; set; }

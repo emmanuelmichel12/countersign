@@ -11,6 +11,7 @@ namespace Countersign.Core.Entities
     {
         public Guid Id { get; set; }
         public required Guid SiteId { get; set; }
+        public Site? Site { get; set; }
         public required string SerialNumber { get; set; }
         public required string Name { get; set; }
         public required string Type { get; set; }
